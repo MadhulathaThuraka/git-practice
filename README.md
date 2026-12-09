@@ -1,8 +1,8 @@
-# My First Git Project
+# My Git Project
 
 
 
 
 
-&#x20; I am learning Git and GitHub step by step.
+&#x20;   Welcome to My Project
 
