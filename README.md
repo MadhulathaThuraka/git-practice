@@ -14,3 +14,5 @@ git and GitHub
 
 I am learning Git merging.
 I am learning Git branching.
+
+I learned how to create a Pull Request in GitHub.
