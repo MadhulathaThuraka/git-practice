@@ -8,5 +8,9 @@
 
 I learned git clone and git pull today.
 
-git and github
+git and GitHub
+
+
+
+I am learning Git merging.
 
